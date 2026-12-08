@@ -49,6 +49,9 @@ The reference hardware–software implementation achieved approximately an 11.66
 
 One particularly interesting observation from the reference design was that the HLS implementation consumed more LUTs than the hand-written RTL implementation.
 
+<img width="326" height="353" alt="image" src="https://github.com/user-attachments/assets/2c149987-b7da-40b3-86fa-ee54b3146d3c" />
+
+
 This helped me understand that HLS is not automatically better in every performance metric. Its major advantage is developer productivity, higher abstraction and rapid design-space exploration.
 
 As a Technical Marketing Engineer, I would recommend the appropriate approach based on the customer's performance requirements, resource constraints and time to market.
